@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile</title>
+  <style>
+        /* Target common tags */
+        main {
+            max-width: 800px;
+            margin: 20px auto;
+            background-color: darkseagreen;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: darksalmon;
+        }
+        
+        section {
+            margin-bottom: 30px;
+            border-bottom: coral;
+            padding-bottom: 20px;
+        }
+
+        /* Styling the Tables */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+        }
+
+        th, td {
+            border: lightpink;
+            padding: 12px;
+            text-align: left;
+        }
+
+        th {
+            background-color: darkorange;
+            color: black;
+        }
+
+      
+
+        /* Styling form and list elements */
+        input, select, textarea {
+            width: 100%;
+            padding: 8px;
+            margin: 8px 0;
+            box-sizing: border-box;
+        }
+
+        code {
+            background-color: darksalmon;
+            padding: 2px 6px;
+            border-radius: 4px;
+        }
+    </style>  
+</head>
+<body bgcolor="lightblue">  
+    <header>
+        <h1>RESUME</h1>
+        <nav>
+            <a href="#Educational Qualification" style="color: #7357ff; margin-right: 15px;">Educational Qualification</a>
+            <a href="#Projects" style="color: #7657ff; margin-right: 15px;">Projects</a>
+            <a href="#Skills" style="color: #5757ff; margin-right: 15px;">Skills</a>
+            <a href="#Enquiry Form" style="color: #575fff;">Enquiry Form</a>
+        </nav>
+    </header>
+<main>
+    <section id="Educational Qualification">
+        <h1>1.Educational Qualification</h1>
+        <p>My educational qualifications are listed below.</p>
+        <table border="1">
+            <caption>Educational Qualification</caption>
+            <thead>
+                <tr>
+                    <th>Degree</th>
+                    <th>Institution</th>
+                    <th>Year</th>
+                    <th>Percentage</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>BTech in computer science</td>
+                    <td>K L University</td>
+                    <td>2025-2029</td>
+                    <td>91%</td>
+                </tr>
+                <tr>
+                    <td>Intermediate</td>
+                    <td>Sri Chaitanya Junior College</td>
+                    <td>2023-2025</td>
+                    <td>87%</td>
+                </tr>
+                <tr>
+                    <td>SSC</td>
+                    <td>Z.P.H.S</td>
+                    <td>2023</td>
+                    <td>8.5</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+ <section id="Projects">
+    <h1>2.Projects</h1>
+              <p>The following are some of the projects I have successfully completed. ✅</p>
+                  <h1>1. Letter Mystery Game (C Programming)</h1>
+                    <p>Developed a console-based Letter Mystery game using the C programming language.</p>
+                     <p>Implemented concepts such as loops, conditional statements, functions, and arrays.</p>
+                        <p>Enhanced problem-solving skills and understanding of basic game logic.</p>
+                            <h1>2. Small Event and Space Scheduler (Python)</h1>
+                            <p>Developed a simple Event and Space Scheduler to manage event bookings and room allocation.</p>
+                                <p>Implemented features for adding, viewing, updating, and deleting event details.</p>
+                                        <p>Used Python data structures to organize scheduling information and prevent conflicts.</p>
+    </section>
+    <section id="Skills">
+        <h1>3.Skills</h1>
+        <p>The following are my core skills.</p>
+        <ul>
+            <li>Data Structures</li>
+            <li>Web Development: HTML, CSS</li>
+            <li>Programming Languages:C, Java, Python</li>
+        </ul>
+    </section>
+    <section id="Enquiry Form">
+        <h1>4.Enquiry Form</h1>
+        <p>I welcome your questions, feedback, or project inquiries. Please use the form below, and I will respond as soon as possible.</p>
+      
+
+    <form action="#" method="POST">
+
+        <label for="name">Student Name:</label>
+        <input type="text" id="name" name="name"
+               placeholder="Enter your full name"
+               style="display:block; width:100%; margin-bottom:15px;">
+
+        <label for="email">Email Address:</label>
+        <input type="email" id="email" name="email"
+               placeholder="Enter your email address"
+               style="display:block; width:100%; margin-bottom:15px;">
+
+        <label for="message">Message:</label>
+        <textarea id="message" name="message" rows="5"
+                  placeholder="Type your enquiry here..."
+                  style="display:block; width:100%; margin-bottom:15px;"></textarea>
+
+        <button type="submit"
+                style="display:block; width:100%; background:#007bff; color:white; border:none; padding:12px; border-radius:4px;">
+            Send Enquiry
+        </button>
+
+  
+    </section>
+</main>
+</body>
+
+</html>
